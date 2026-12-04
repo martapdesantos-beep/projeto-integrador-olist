@@ -1,31 +1,39 @@
-# Impacto dos Atrasos nas Entregas sobre e a Satisfação dos Clientes (Olist)
-Projeto Integrador: Ciência de Dados Aplicada a Situações de Mercado (Senac), 1.ª entrega.
+# Impacto dos Atrasos nas Entregas sobre a Satisfação dos Clientes (OLIST)
+
+Projeto Integrador IV: Ciência de Dados Aplicada a Situações de Mercado (SENAC) — 1ª Entrega.
 
 ## Problema
-Os atrasos nas entregas afetam a satisfação dos clientes? Este projeto busca analisar a relação entre o atraso em relação a data estimada de entrega e a nota de avaliação ('review_score') dos pedidos na base da Olist, além de identificarmos categorias, regiões e até períodos que concentram mais atrasos.
 
+Os atrasos nas entregas afetam a satisfação dos clientes? Este projeto analisa a relação entre o atraso em relação às datas estimadas de entrega e a nota de avaliação (`review_score`) dos pedidos na base da OLIST, além de identificar categorias, regiões e períodos sazonais que concentram os principais gargalos logísticos.
 
 ## Dados
-Brazilian E-Commerce Public Dataset by Olist (2016–2018) - (https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-Tabelas utilizadas: olist_order_items_dataset, olist_costumers_dataset, olist_order_items_dataset, olist_orders_dataset e olist_order_reviews_dataset.
+Conjunto de dados públicos sobre o comércio eletrônico brasileiro da OLIST (2016–2018), disponível no [Kaggle – Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce).
 
+**Tabelas utilizadas:**
+- `olist_orders_dataset`
+- `olist_customers_dataset`
+- `olist_order_items_dataset`
+- `olist_products_dataset`
+- `olist_order_reviews_dataset`
 
-## Principais resultados
-- 96.478 pedidos com status `delivered`, base ampla para cruzar logística e satisfação.
-- Categorias com mais pedidos atrasados: `cama_mesa_banho` e `beleza_saude`.
-- Sudeste concentra o maior volume absoluto de atrasos (4.048 pedidos).
-- Picos de atraso em novembro de 2017 e março de 2018.
-- Média de `review_score` cai de 4,29 (no prazo) para 3,29 (até 3 dias de atraso) e 2,11 (até 7 dias).
+## Principais Resultados
 
+- **96.478** pedidos concluídos com status `delivered`, formando uma base robusta para cruzar desempenho logístico e satisfação.
+- **Categorias com maior volume de atrasos:** `cama_mesa_banho` (689) e `beleza_saude` (649).
+- **Concentração geográfica:** a região Sudeste reúne o maior volume absoluto de atrasos (**4.048** pedidos).
+- **Sazonalidade:** picos expressivos de atraso registrados em **novembro de 2017** e **março de 2018**.
+- **Impacto na avaliação:** a média de `review_score` cai de **4,29** (no prazo) para **3,29** (até 3 dias de atraso), **2,11** (até 7 dias) e **1,68** (até 15 dias).
 
-## Tecnologias
-- Python (utilizadas as bibliotecas pandas, numpy, matplotlib e integração com Kaggle feita via kagglehub)
-- Google Colab
+## Tecnologias e Ferramentas
 
+- **Python:** utilizado com as bibliotecas `pandas`, `numpy` e `matplotlib` (integração com o Kaggle via `kagglehub`).
+- **Google Colab:** [Acessar Notebook da Análise Exploratória](https://colab.research.google.com/drive/16Ny-rM393Qv4Bi6jvlj06Y47oI0C0BC6?usp=sharing)
+- **GitHub:** controle de versão e armazenamento dos códigos-fonte.
 
 ## Equipe
-- IAN INAGAKI SANTOS   
-- KATHLEEN DE OLIVEIRA MAIA   
-- LUIZ FELIPE DA SILVA LEITE   
-- MARTA PEREIRA SANTOS   
+
+- Ian Inagaki Santos
+- Kathleen de Oliveira Maia
+- Luiz Felipe da Silva Leite
+- Marta Pereira Santos
